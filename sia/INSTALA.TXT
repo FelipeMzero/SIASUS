@@ -1,0 +1,93 @@
+----- instala.Txt ----------------------------------------------------
+- Telefones do setor de atendimento ao usuario
+  21 3985-7292 / 3985-7084 / 3985-7842.  
+                                                                             
+- Participe do FORUM DATASUS - SISTEMAS DE INFORMACOES AMBULATORIAIS         
+  http://forum.datasus.gov.br                                                
+                                                                             
+- Pagina para acompanhamento de remessas:  http://sia.datasus.gov.br/        
+
+- ATENCAO : Nao utilize programas externos para abrir ou ler ou alterar os
+            arquivos .DBF do sistema, o DATASUS nao se responsabiliza por
+            programas externos, como por exemplo a planilha eletronia EXCEL.
+
+- Manual de Instalação: ftp://arpoador.datasus.gov.br/siasus/Documentos/sia/Manual-Instalacao-SIA-2019.pdf
+UTILITARIO PARA INSTALACAO DO SIA/SUS
+
+PASSO A PASSO :
+
+1 - Localize a pasta C:\INSTSIA e o arquivo INSTSIA0200.EXE. Execute o
+arquivo e, com isso, será exibida a tela de boas-vindas do assistente de instalação
+do SIA:
+
+2 - Ao clicar no botão avançar, terá início a instalação da versão 04.XX do
+sistema. O Sistema exibe, então, tela de escolha de pasta de destino e sugere a
+criação da pasta siasus para salvar os arquivos a serem instalados.
+
+3 - Ao clicar no botão avançar, o sistema exibe tela de escolha de atalho no
+menu iniciar do Windows.
+
+4 - Ao clicar no botão avançar, o sistema exibe tela com o local de destino da
+instalação e do atalho no menu iniciar do Windows.
+
+5 - Ao clicar no botão instalar, o sistema copia todos os arquivos necessários
+para inicialização do SIA para a pasta de destino escolhida, cria um atalho na área
+de trabalho e outro atalho na pasta do menu iniciar do Windows.
+
+6 - O Sistema exibe tela de conclusão de instalação e basta clicar em
+“Concluir” para sair do programa de instalação.
+Após a instalação do SIA, localize o atalho do SIA32.EXE na área de
+trabalho. Clique duas vezes nesse arquivo e será aberta a tela de inicialização do
+SIA.
+
+7 - O sistema apresenta mensagem de criando arquivos. Pressione a Barra
+Espaço duas vezes para continuar e o sistema apresentará mensagem com
+informação sobre o Kit do SIA (imagem abaixo), que não será repetida
+posteriormente. Tecle 7 para continuar ou clique em Esc para sair do sistema. 
+
+8 - Ao teclar 7 e continuar, será exibida mensagem de Instalação Estadual
+incorreta com a condição de gestão. Pressione, então, a Barra Espaço para
+continuar a instalação.
+
+9 - Em seguida será aberta a tela Atualizar os Dados da Secretaria. Ao
+preencher a sigla da UF, a aplicação irá carregar automaticamente os dados com
+sigla, código e nome da UF. Na sequência, deverá ser preenchido o campo
+Indicador de Secretaria, em que as opções de preenchimento são E (para
+secretaria estadual) ou M (para secretaria municipal), em que poderá ser seguido
+um dos caminhos listados abaixo (a ou b) a depender do tipo de secretaria.
+
+    a) Secretaria Estadual de Saúde
+    Preencher o campo Indicador de Secretaria com E (estadual) e clicar na
+    tecla Enter para habilitar os campos Sigla da Secretaria de Saúde (que já virá
+    preenchida por default com padrão SES-UF), CNPJ da Secretaria de Saúde e
+    Processamento Inicial, que deverão ser informados pelo operador.
+
+10 - Ao informar todos os campos acima, será solicitada, no final da tela, a
+confirmação dos dados informados. Ao selecionar NÃO, a aplicação retornará para
+passo de informação da UF. Caso selecione SIM, a tela será fechada
+automaticamente. 
+
+
+    b) Secretaria Municipal de Saúde
+    Preencher o campo Indicador de Secretaria com M (municipal), posteriormente 
+    será aberta a seguinte tela para que seja selecionado o Município de sua Secretaria.
+    
+11 - Ao selecionar NÃO na tela anterior, a aplicação retornará para o passo de
+escolha do município. Caso selecione SIM, serão habilitados os campos Sigla da
+Secretaria de Saúde (que já virá preenchida por default com padrão SMSmunicípio), CNPJ da Secretaria de Saúde e Tipo de Gestão e Processamento
+Inicial, que deverão ser informados pelo operador.
+
+Para o preenchimento do campo Tipo de Gestão, na tela acima, deverá ser informada uma das seguintes opções:
+     EP - Gestão Estadual Plena do Sistema
+     MN - Gestão Municipal Plena do Sistema pela NOAS
+     PA - Gestão Municipal Plena da Atenção Básica pela NOAS
+     PG - Gestão Municipal com Adesão ao Pacto de Gestão
+
+Ao informar todos os campos acima, inclusive a competência de Processamento Inicial, 
+será solicitada, no final da tela, a confirmação dos dados informados. Ao selecionar 
+NÃO, a aplicação retornará para passo de informação da UF. Caso selecione SIM, 
+a tela será fechada automaticamente.
+
+OBS.: Caso, durante a inicialização do SIA, seja necessário retornar um passo anterior,
+deve-se clicar Esc. 
+    

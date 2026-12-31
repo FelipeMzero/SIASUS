@@ -1,10 +1,10 @@
 {
   "repository": "FelipeMzero/SIASUS",
-  "updated_at": "2026-12-30 20:30:33 BRT",
-  "updated_date": "2026-12-30",
-  "total_files": 10,
-  "total_bytes": 68916993,
-  "total_human": "65.7 MB",
+  "updated_at": "2026-12-30 21:24:55 BRT",
+  "updated_date": "2026-12-31",
+  "total_files": 34,
+  "total_bytes": 418315707,
+  "total_human": "398.9 MB",
   "categories": [
     {
       "id": "bpa",
@@ -13,11 +13,22 @@
       "group": "SIASUS / Ambulatorial",
       "description": "Programa para captação e processamento da produção ambulatorial (BPA-C e BPA-I).",
       "source": "ftp://ftp.datasus.gov.br/siasus/BPA",
-      "file_count": 2,
+      "file_count": 3,
       "installer_count": 1,
-      "total_bytes": 7851507,
-      "total_human": "7.5 MB",
+      "total_bytes": 8165087,
+      "total_human": "7.8 MB",
       "files": [
+        {
+          "name": "Layout_Exportacao_BPA.pdf",
+          "path": "bpa/Layout_Exportacao_BPA.pdf",
+          "size_bytes": 313580,
+          "size_human": "306.2 KB",
+          "sha256": "f318bc0359b378e8455280f87dec0ad8c016bcf853d640f2f83353e5648f9f1f",
+          "version": "Documentação",
+          "kind": "doc",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/bpa/Layout_Exportacao_BPA.pdf"
+        },
         {
           "name": "BPAMAG0501.exe",
           "path": "bpa/BPAMAG0501.exe",
@@ -49,11 +60,67 @@
       "group": "SIASUS / Ambulatorial",
       "description": "Aplicativo principal do SIA para recepção, consistência e processamento ambulatorial.",
       "source": "ftp://ftp.datasus.gov.br/siasus/SIA",
-      "file_count": 0,
-      "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "file_count": 5,
+      "installer_count": 2,
+      "total_bytes": 9838329,
+      "total_human": "9.4 MB",
+      "files": [
+        {
+          "name": "versaominima.txt",
+          "path": "sia/versaominima.txt",
+          "size_bytes": 2467,
+          "size_human": "2.4 KB",
+          "sha256": "a09626743838d48120f58e99886bbfde6932b476b339521cca45f00ad7f108f8",
+          "version": "Documentação",
+          "kind": "doc",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sia/versaominima.txt"
+        },
+        {
+          "name": "SIA0614.exe",
+          "path": "sia/SIA0614.exe",
+          "size_bytes": 7591161,
+          "size_human": "7.2 MB",
+          "sha256": "13058a7d799d3bc95db256e44e82c409a91061ccd6d1b76796733e1a184603c7",
+          "version": "v06.14",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sia/SIA0614.exe"
+        },
+        {
+          "name": "LERNOTAS.TXT",
+          "path": "sia/LERNOTAS.TXT",
+          "size_bytes": 184474,
+          "size_human": "180.2 KB",
+          "sha256": "0b5f97e4bd12a7879e1e88c8912dab362b21196fa3b3eb1c60f3114f92b96b8d",
+          "version": "Documentação",
+          "kind": "doc",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sia/LERNOTAS.TXT"
+        },
+        {
+          "name": "INSTSIA0200.exe",
+          "path": "sia/INSTSIA0200.exe",
+          "size_bytes": 2055275,
+          "size_human": "2.0 MB",
+          "sha256": "0cd5cfe1afb35d16e4be22d9ee85b012c95659da466233445946d11d14f333dc",
+          "version": "v02.00",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sia/INSTSIA0200.exe"
+        },
+        {
+          "name": "INSTALA.TXT",
+          "path": "sia/INSTALA.TXT",
+          "size_bytes": 4952,
+          "size_human": "4.8 KB",
+          "sha256": "369b3a9ec9ddefbda64c1e4705acc0ec12cbd1e8c5d5748347f764a40cef1c50",
+          "version": "Documentação",
+          "kind": "doc",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sia/INSTALA.TXT"
+        }
+      ]
     },
     {
       "id": "bdsia",
@@ -164,11 +231,23 @@
       "group": "SIASUS / Ambulatorial",
       "description": "Sistema de captação de APAC magnética para procedimentos de alta complexidade.",
       "source": "ftp://ftp.datasus.gov.br/siasus/APAC",
-      "file_count": 0,
+      "file_count": 1,
       "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "total_bytes": 425951,
+      "total_human": "416.0 KB",
+      "files": [
+        {
+          "name": "layout_Exportacao_APAC.pdf",
+          "path": "apac/layout_Exportacao_APAC.pdf",
+          "size_bytes": 425951,
+          "size_human": "416.0 KB",
+          "sha256": "8eaca4f9bd360ee930ef49ea92aa10a7a2dae174d0c26abb969408f3ccfdead4",
+          "version": "Documentação",
+          "kind": "doc",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/apac/layout_Exportacao_APAC.pdf"
+        }
+      ]
     },
     {
       "id": "fpo",
@@ -190,11 +269,45 @@
       "group": "SIASUS / Ambulatorial",
       "description": "Sistema para registro de atenção domiciliar e atenção psicossocial (CAPS).",
       "source": "ftp://ftp.datasus.gov.br/siasus/RAAS",
-      "file_count": 0,
-      "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "file_count": 3,
+      "installer_count": 1,
+      "total_bytes": 4720592,
+      "total_human": "4.5 MB",
+      "files": [
+        {
+          "name": "raas_leiame.txt",
+          "path": "raas/raas_leiame.txt",
+          "size_bytes": 7280,
+          "size_human": "7.1 KB",
+          "sha256": "a3fe6ccd463338023d5b8ddd24567596f3da783a2e1bbf608a9eb02f268657fb",
+          "version": "Documentação",
+          "kind": "doc",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/raas/raas_leiame.txt"
+        },
+        {
+          "name": "RAAS3_ATUALIZA_0305.exe",
+          "path": "raas/RAAS3_ATUALIZA_0305.exe",
+          "size_bytes": 4644362,
+          "size_human": "4.4 MB",
+          "sha256": "3a34d09e09c853b9ccbacb5e09349e9c924c514bd1173b0267de28d7efaf61d3",
+          "version": "v03.05",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/raas/RAAS3_ATUALIZA_0305.exe"
+        },
+        {
+          "name": "Layout_Exportacao_RAAS.pdf",
+          "path": "raas/Layout_Exportacao_RAAS.pdf",
+          "size_bytes": 68950,
+          "size_human": "67.3 KB",
+          "sha256": "1ce2364885e5587fd2715420de7444ac65961f2c542086c55ea96f624df07083",
+          "version": "Documentação",
+          "kind": "doc",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/raas/Layout_Exportacao_RAAS.pdf"
+        }
+      ]
     },
     {
       "id": "autorizador",
@@ -203,11 +316,34 @@
       "group": "SIASUS / Ambulatorial",
       "description": "Módulo autorizador de procedimentos ambulatoriais e emissão de APAC.",
       "source": "ftp://ftp.datasus.gov.br/siasus/autorizador",
-      "file_count": 0,
-      "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "file_count": 2,
+      "installer_count": 1,
+      "total_bytes": 15699832,
+      "total_human": "15.0 MB",
+      "files": [
+        {
+          "name": "Layout_Importacao_Autorizador.pdf",
+          "path": "autorizador/Layout_Importacao_Autorizador.pdf",
+          "size_bytes": 414416,
+          "size_human": "404.7 KB",
+          "sha256": "a8a5981a6acc259828096792722024043c7e58dcb1e52184171148a4c402bd02",
+          "version": "Documentação",
+          "kind": "doc",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/autorizador/Layout_Importacao_Autorizador.pdf"
+        },
+        {
+          "name": "AUTORIZADOR_SETUP.exe",
+          "path": "autorizador/AUTORIZADOR_SETUP.exe",
+          "size_bytes": 15285416,
+          "size_human": "14.6 MB",
+          "sha256": "226e68e4e5c2ef3d8749bdc788481f80eb79d5ac13dc51c89ecdc1cf96082aaa",
+          "version": "—",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/autorizador/AUTORIZADOR_SETUP.exe"
+        }
+      ]
     },
     {
       "id": "sisaih01",
@@ -216,11 +352,45 @@
       "group": "SIHSUS / Hospitalar",
       "description": "Sistema de captação e digitação de Autorização de Internação Hospitalar (AIH).",
       "source": "ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/Programas",
-      "file_count": 0,
-      "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "file_count": 3,
+      "installer_count": 3,
+      "total_bytes": 60492772,
+      "total_human": "57.7 MB",
+      "files": [
+        {
+          "name": "sisaih01_ver2560.exe",
+          "path": "sisaih01/sisaih01_ver2560.exe",
+          "size_bytes": 16900229,
+          "size_human": "16.1 MB",
+          "sha256": "7a10a759d9af9d5c33aabece063a1031e749bfa7415b4b18a15e4a963cbb4c65",
+          "version": "v25.60",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sisaih01/sisaih01_ver2560.exe"
+        },
+        {
+          "name": "sisaih01_ver2550.exe",
+          "path": "sisaih01/sisaih01_ver2550.exe",
+          "size_bytes": 17178447,
+          "size_human": "16.4 MB",
+          "sha256": "f090a91d91a084c9a29093c2a18b42ffc6583b1eb860e49e3362ecb649b4e7e5",
+          "version": "v25.50",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sisaih01/sisaih01_ver2550.exe"
+        },
+        {
+          "name": "sisaih01_ver2542.exe",
+          "path": "sisaih01/sisaih01_ver2542.exe",
+          "size_bytes": 26414096,
+          "size_human": "25.2 MB",
+          "sha256": "eaccda864c78d5d19d52e540a1c80f9a2d5f784f1fcc9fa1d64ac3d4a6f1ba5c",
+          "version": "v25.42",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sisaih01/sisaih01_ver2542.exe"
+        }
+      ]
     },
     {
       "id": "sihd2",
@@ -229,11 +399,45 @@
       "group": "SIHSUS / Hospitalar",
       "description": "Processamento descentralizado das AIHs pelos gestores estaduais e municipais.",
       "source": "ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/Programas",
-      "file_count": 0,
-      "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "file_count": 3,
+      "installer_count": 3,
+      "total_bytes": 187519566,
+      "total_human": "178.8 MB",
+      "files": [
+        {
+          "name": "SIHD2_2370.exe",
+          "path": "sihd2/SIHD2_2370.exe",
+          "size_bytes": 63343323,
+          "size_human": "60.4 MB",
+          "sha256": "63909a6c27458768f8917ac601da2d34d28d3ddb316db09110e551a61d8d14ed",
+          "version": "v23.70",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sihd2/SIHD2_2370.exe"
+        },
+        {
+          "name": "SIHD2_2360.exe",
+          "path": "sihd2/SIHD2_2360.exe",
+          "size_bytes": 62476072,
+          "size_human": "59.6 MB",
+          "sha256": "b47c6d2788eb38bbdb3dfe36a49809f5c2909f3ec7cd83272ac6957c85d7efd5",
+          "version": "v23.60",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sihd2/SIHD2_2360.exe"
+        },
+        {
+          "name": "SIHD2_2351.exe",
+          "path": "sihd2/SIHD2_2351.exe",
+          "size_bytes": 61700171,
+          "size_human": "58.8 MB",
+          "sha256": "ed319c85826aa9be363ad8e97f38ccb776247061837a90ac3c4c7b88015d70f6",
+          "version": "v23.51",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sihd2/SIHD2_2351.exe"
+        }
+      ]
     },
     {
       "id": "sihdts",
@@ -242,11 +446,34 @@
       "group": "SIHSUS / Hospitalar",
       "description": "Versão Terminal Server do processamento hospitalar SIHD.",
       "source": "ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/Programas",
-      "file_count": 0,
-      "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "file_count": 2,
+      "installer_count": 2,
+      "total_bytes": 6515396,
+      "total_human": "6.2 MB",
+      "files": [
+        {
+          "name": "SIHDTS_2200.exe",
+          "path": "sihdts/SIHDTS_2200.exe",
+          "size_bytes": 3260661,
+          "size_human": "3.1 MB",
+          "sha256": "cc2f9ffa14d5af25b4d141379ab7f691bd89cf58f19a862905a38e0f93234fbe",
+          "version": "v22.00",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sihdts/SIHDTS_2200.exe"
+        },
+        {
+          "name": "SIHDTS_2190.exe",
+          "path": "sihdts/SIHDTS_2190.exe",
+          "size_bytes": 3254735,
+          "size_human": "3.1 MB",
+          "sha256": "3a1352c09b9896b37ca978849ccb600db065e5c282c3afd47b9bb6e23f195095",
+          "version": "v21.90",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/sihdts/SIHDTS_2190.exe"
+        }
+      ]
     },
     {
       "id": "cnes",
@@ -255,11 +482,23 @@
       "group": "CNES",
       "description": "Instaladores, atualizações e tabelas de domínios do SCNES local.",
       "source": "ftp://ftp.datasus.gov.br/cnes/Versoes-Fces-Nacional",
-      "file_count": 0,
-      "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "file_count": 1,
+      "installer_count": 1,
+      "total_bytes": 1044453,
+      "total_human": "1020.0 KB",
+      "files": [
+        {
+          "name": "SCNES_DOMINIOS.ZIP",
+          "path": "cnes/SCNES_DOMINIOS.ZIP",
+          "size_bytes": 1044453,
+          "size_human": "1020.0 KB",
+          "sha256": "36d81190f51e06b8d9a82a9ace8f229d63f195e66d42ebd5b368960b545fedd4",
+          "version": "—",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/cnes/SCNES_DOMINIOS.ZIP"
+        }
+      ]
     },
     {
       "id": "ciha",
@@ -268,11 +507,45 @@
       "group": "CIHA",
       "description": "Sistemas CIHA01 (captação) e CIHA02 (processamento) para atendimentos não-SUS.",
       "source": "ftp://ftp.datasus.gov.br/CIHA/downloads",
-      "file_count": 0,
-      "installer_count": 0,
-      "total_bytes": 0,
-      "total_human": "0 B",
-      "files": []
+      "file_count": 3,
+      "installer_count": 3,
+      "total_bytes": 62828243,
+      "total_human": "59.9 MB",
+      "files": [
+        {
+          "name": "InstaladorCIHA02V1.0.4.4.zip",
+          "path": "ciha/InstaladorCIHA02V1.0.4.4.zip",
+          "size_bytes": 22266522,
+          "size_human": "21.2 MB",
+          "sha256": "f24fd2412b2218ef3cba3da2bfe05f25d45ceecc3dd48ab7ad55ad6047c5a9a9",
+          "version": "v1.0.4.4",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/ciha/InstaladorCIHA02V1.0.4.4.zip"
+        },
+        {
+          "name": "InstaladorCIHA01V1.0.4.5.zip",
+          "path": "ciha/InstaladorCIHA01V1.0.4.5.zip",
+          "size_bytes": 20281200,
+          "size_human": "19.3 MB",
+          "sha256": "6c09a7941010ea99558f8c91fed4b580cd7331c010513226bc57ee08b6feda4b",
+          "version": "v1.0.4.5",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/ciha/InstaladorCIHA01V1.0.4.5.zip"
+        },
+        {
+          "name": "InstaladorCIHA01V1.0.4.4.zip",
+          "path": "ciha/InstaladorCIHA01V1.0.4.4.zip",
+          "size_bytes": 20280521,
+          "size_human": "19.3 MB",
+          "sha256": "358f8423ea30dd444210a93dcfbb2c3a41ad7f09c959a7b8b572e31ce0666b38",
+          "version": "v1.0.4.4",
+          "kind": "installer",
+          "storage": "git",
+          "download_url": "https://github.com/FelipeMzero/SIASUS/raw/main/ciha/InstaladorCIHA01V1.0.4.4.zip"
+        }
+      ]
     }
   ]
 }
